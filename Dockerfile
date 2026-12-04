@@ -1,9 +1,9 @@
 FROM docker.io/alpine:latest
 
 # Set Piwigo and PHP Version
-ARG PHP_VERSION="84"
-ARG PIWIGO_VERSION="16.5.0"
-ARG BUILD_VERSION=${PIWIGO_VERSION}b
+ARG PHP_VERSION="85"
+ARG PIWIGO_VERSION="17.0.0beta1"
+ARG BUILD_VERSION=${PIWIGO_VERSION}a
 
 # Install dependencies
 RUN apk add --update --no-cache \
@@ -15,7 +15,7 @@ RUN apk add --update --no-cache \
 	php${PHP_VERSION}-ffi php${PHP_VERSION}-fileinfo php${PHP_VERSION}-ftp \
 	php${PHP_VERSION}-gd php${PHP_VERSION}-gettext php${PHP_VERSION}-iconv \
 	php${PHP_VERSION}-imap php${PHP_VERSION}-intl php${PHP_VERSION}-mbstring \
-	php${PHP_VERSION}-mysqli php${PHP_VERSION}-mysqlnd php${PHP_VERSION}-opcache \
+	php${PHP_VERSION}-mysqli php${PHP_VERSION}-mysqlnd \
 	php${PHP_VERSION}-openssl php${PHP_VERSION}-pcntl php${PHP_VERSION}-pdo \
 	php${PHP_VERSION}-pdo_mysql php${PHP_VERSION}-phar php${PHP_VERSION}-posix \
 	php${PHP_VERSION}-session php${PHP_VERSION}-shmop php${PHP_VERSION}-simplexml \
