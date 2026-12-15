@@ -2,7 +2,7 @@ FROM docker.io/alpine:latest
 
 # Set Piwigo and PHP Version
 ARG PHP_VERSION="85"
-ARG PIWIGO_VERSION="17.0.0beta1"
+ARG PIWIGO_VERSION="17.0.0beta3"
 ARG BUILD_VERSION=${PIWIGO_VERSION}a
 
 # Install dependencies
@@ -15,14 +15,14 @@ RUN apk add --update --no-cache \
 	php${PHP_VERSION}-ffi php${PHP_VERSION}-fileinfo php${PHP_VERSION}-ftp \
 	php${PHP_VERSION}-gd php${PHP_VERSION}-gettext php${PHP_VERSION}-iconv \
 	php${PHP_VERSION}-imap php${PHP_VERSION}-intl php${PHP_VERSION}-mbstring \
-	php${PHP_VERSION}-mysqli php${PHP_VERSION}-mysqlnd \
-	php${PHP_VERSION}-openssl php${PHP_VERSION}-pcntl php${PHP_VERSION}-pdo \
-	php${PHP_VERSION}-pdo_mysql php${PHP_VERSION}-phar php${PHP_VERSION}-posix \
-	php${PHP_VERSION}-session php${PHP_VERSION}-shmop php${PHP_VERSION}-simplexml \
-	php${PHP_VERSION}-sockets php${PHP_VERSION}-sodium php${PHP_VERSION}-sysvmsg \
-	php${PHP_VERSION}-sysvsem php${PHP_VERSION}-sysvshm php${PHP_VERSION}-tokenizer \
-	php${PHP_VERSION}-xml php${PHP_VERSION}-xmlreader php${PHP_VERSION}-xmlwriter \
-	php${PHP_VERSION}-xsl php${PHP_VERSION}-zip \
+	php${PHP_VERSION}-mysqli php${PHP_VERSION}-mysqlnd php${PHP_VERSION}-openssl \
+	php${PHP_VERSION}-pcntl php${PHP_VERSION}-pdo php${PHP_VERSION}-pdo_mysql \
+	php${PHP_VERSION}-phar php${PHP_VERSION}-posix php${PHP_VERSION}-session \
+	php${PHP_VERSION}-shmop php${PHP_VERSION}-simplexml php${PHP_VERSION}-sockets \
+	php${PHP_VERSION}-sodium php${PHP_VERSION}-sysvmsg php${PHP_VERSION}-sysvsem \
+	php${PHP_VERSION}-sysvshm php${PHP_VERSION}-tokenizer php${PHP_VERSION}-xml \
+	php${PHP_VERSION}-xmlreader php${PHP_VERSION}-xmlwriter php${PHP_VERSION}-xsl \
+	php${PHP_VERSION}-zip \
 	# Extra dependencies
 	acl curl exiftool findutils icu-data-full postfix tzdata  \
 	# Imagemagick and media editing tools
