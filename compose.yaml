@@ -4,7 +4,7 @@ networks:
 
 services:
   piwigo-main:
-    image: piwigo/piwigo:latest
+    image: piwigo/piwigo:12.3
     restart: always
     environment:
       - TZ=${timezone}
@@ -27,7 +27,7 @@ services:
       - MARIADB_USER=piwigodb_user
       - MARIADB_DATABASE=piwigodb
       # Defined in .env
-      - MARIADB_PASSWORD=${db_user_password} 
+      - MARIADB_PASSWORD=${db_user_password}
       - TZ=${timezone}
     networks:
       - piwigo-network
