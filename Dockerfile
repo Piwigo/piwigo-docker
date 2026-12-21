@@ -2,7 +2,7 @@ FROM docker.io/alpine:latest
 
 # Set Piwigo and PHP Version
 ARG PHP_VERSION="85"
-ARG PIWIGO_VERSION="17.0.0beta3"
+ARG PIWIGO_VERSION="17.0.0rc1"
 ARG BUILD_VERSION=${PIWIGO_VERSION}a
 
 # Install dependencies
