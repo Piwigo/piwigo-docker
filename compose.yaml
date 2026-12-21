@@ -4,7 +4,7 @@ networks:
 
 services:
   piwigo-main:
-    image: piwigo/piwigo:12.3
+    image: piwigo/piwigo:latest
     restart: always
     environment:
       - TZ=${timezone}
@@ -20,7 +20,7 @@ services:
       - ./piwigo-data/piwigo:/var/www/html/piwigo/
       - ./piwigo-data/scripts:/usr/local/bin/scripts/
   piwigo-db:
-    image: docker.io/library/mariadb:lts
+    image: docker.io/library/mariadb:12.3
     restart: always
     environment:
       - MARIADB_RANDOM_ROOT_PASSWORD=true
