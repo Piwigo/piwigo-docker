@@ -10,8 +10,6 @@ services:
       - PIWIGO_GID=${PIWIGO_GID}
     ports:
       - ${piwigo_port}:80
-    depends_on:
-      - piwigo-db
     volumes:
       - ./piwigo-data/piwigo:/var/www/html/piwigo/
       - ./piwigo-data/scripts:/usr/local/bin/scripts/
